@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Blog Website</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(120deg, #e0eafc, #cfdef3);
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(255,255,255,0.7);
+      border-bottom: 2px solid #ddd;
+    }
+
+    header h1 {
+      margin: 15px 0;
+      font-size: 2.6rem;
+      color: #2c3e50;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Navigation */
+    nav {
+      text-align: center;
+      background: #f4f4f4;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+      color: #2c3e50;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #1abc9c;
+    }
+
+    /* Blog Section */
+    .blog-section {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .blog-section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    .blog-card {
+      background: #fff;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 650px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      border: 1px solid #eee;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .blog-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .blog-card h3 {
+      margin: 10px 0;
+      color: #1abc9c;
+    }
+
+    .blog-card p {
+      color: #444;
+      font-size: 0.95rem;
+    }
+
+    .blog-card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #1abc9c;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .blog-card a:hover {
+      background: #16a085;
+    }
+
+    /* About Section */
+    #about {
+      padding: 30px;
+      text-align: center;
+      background: rgba(255,255,255,0.6);
+      border-radius: 12px;
+      margin: 30px 20px;
+    }
+
+    #about h2 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    #about p {
+      color: #444;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #f4f4f4;
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="image/profie.jpg" alt="Profile" class="profile-img">
+    <h1>Welcome to My Blog</h1>
+    <p>Sharing thoughts, projects & experiences</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="project.html">Projects</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <!-- Blog Section -->
+  <section class="blog-section">
+    <h2>Latest Blogs</h2>
+    <div class="blog-card">
+      <img src="image/blog1.jpg" alt="Blog 1">
+      <h3>Blog Post One</h3>
+      <p>A short description about blog 1 goes here...</p>
+      <a href="image/blog1.jpg" target="_blank">Read More</a>
+    </div>
+
+    <div class="blog-card">
+      <img src="image/blog2.jpg" alt="Blog 2">
+      <h3>Blog Post Two</h3>
+      <p>A short description about blog 2 goes here...</p>
+      <a href="image/blog2.jpg" target="_blank">Read More</a>
+    </div>
+
+    <div class="blog-card">
+      <img src="image/blog3.jpg" alt="Blog 3">
+      <h3>Blog Post Three</h3>
+      <p>A short description about blog 3 goes here...</p>
+      <a href="image/blog3.jpg" target="_blank">Read More</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a passionate learner who loves coding, design, and writing blogs. 
+    This website is my personal space where I share projects, thoughts, and ideas.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Blog | Designed with simplicity</p>
+  </footer>
+
+</body>
+</html>
