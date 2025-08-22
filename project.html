@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(120deg, #e0eafc, #cfdef3);
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(255,255,255,0.7);
+      border-bottom: 2px solid #ddd;
+    }
+
+    header h1 {
+      margin: 10px 0;
+      font-size: 2.6rem;
+      color: #2c3e50;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* Navigation */
+    nav {
+      text-align: center;
+      background: #f4f4f4;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+      color: #2c3e50;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #1abc9c;
+    }
+
+    /* Projects Section */
+    .projects {
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .project-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #eee;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .project-card h3 {
+      color: #1abc9c;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    .project-card a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 8px 14px;
+      background: #1abc9c;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .project-card a:hover {
+      background: #16a085;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #f4f4f4;
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>My Projects</h1>
+    <p>A showcase of my creative work</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="project.html">Projects</a>
+    <a href="index.html#about">About</a>
+  </nav>
+
+  <!-- Projects Section -->
+  <section class="projects">
+    <div class="project-card">
+      <h3>🌿 Project One</h3>
+      <p>A calm, minimal project with clean UI design.</p>
+      <a href="#">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3>📱 Project Two</h3>
+      <p>A responsive web design for modern devices.</p>
+      <a href="#">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3>⚙️ Project Three</h3>
+      <p>An experimental build with creative layouts.</p>
+      <a href="#">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3>🎨 Project Four</h3>
+      <p>A portfolio template with pastel theme colors.</p>
+      <a href="#">View Project</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Blog | Designed with simplicity</p>
+  </footer>
+
+</body>
+</html>
